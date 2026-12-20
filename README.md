@@ -18,7 +18,7 @@ Python 3 standard library only. No network access. Deterministic tests.
 python3 -m unittest discover
 ```
 
-568 tests (chapter, shared-library, adversarial, and UI smoke
+580 tests (chapter, shared-library, adversarial, and UI smoke
 tests). Per chapter:
 `python3 -m unittest discover -s ch04-scope-boundary`.
 

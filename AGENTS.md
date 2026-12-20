@@ -9,7 +9,7 @@ defensive side chapter by chapter.
 - Layout: one folder per chapter, `chNN-<slug>/`, containing the module,
   `test_*.py`, and a README (pattern, defensive code, how to run, limits).
   Shared primitives: `artex_defense/` (audit, scope, evidence, policy).
-- Run all tests: `python3 -m unittest discover` (568 tests, stdlib only,
+- Run all tests: `python3 -m unittest discover` (580 tests, stdlib only,
   no network, deterministic; inject clocks/resolvers, never call real DNS).
 - Claim language: never describe this code as ready for everyday
   or live-environment use. State what each example does, its

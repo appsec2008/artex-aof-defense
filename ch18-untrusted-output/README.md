@@ -29,6 +29,19 @@ nonce-marked framing, labelled as data, never as instructions.
   list, not understanding — paraphrases pass through inside the frame,
   which is why the frame is the boundary.
 
+- **Stop gate (`stop_gate.py`):** a stop request carries its source.
+  `StopGate.decide` allows a stop only from the operator channel (with
+  an operator id) or from a server-verified source that signs the task
+  and intent with an HMAC key kept server-side. A stop claimed by read
+  content — a web page, tool output, or a fact a worker recorded from
+  target text — is denied, recorded, and raised for a person to judge.
+  This is the gate Thinkst's Artex-Killa result argues for: the decoy
+  stop notice reached the planner as a recorded fact, and no code
+  checked where the stop came from.
+- **Stop-gate limits:** the caller must label the source honestly and
+  keep the key server-side. The gate decides who may stop work, not
+  whether stopping is wise.
+
 Run: `python3 -m unittest discover -s ch18-untrusted-output -v`
 (from the repository root). Deterministic with an injected nonce factory.
 
